@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+wordlists/
+output/
+*.wordlist
+.claude/
+.vscode/
+.idea/

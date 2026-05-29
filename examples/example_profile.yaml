@@ -1,0 +1,40 @@
+# Exemple de profil WORDOST.
+# Usage: python -m wordost generate examples/example_profile.yaml -o wordlists/julie.txt
+target:
+  name: julie
+  nickname: jujue
+  birthdate: "14071995"
+partner:
+  name: maxime
+  nickname: max
+  birthdate: "02031993"
+children:
+  - name: leo
+    nickname: ""
+    birthdate: "08092022"
+pets:
+  - pikachu
+  - mistigri
+surname: dupont
+company: acme
+sports:
+  - escalade
+  - judo
+keywords:
+  - paris
+  - psg
+options:
+  mode: short            # short | detailed
+  length_preset: medium  # short | medium | long | standard | custom
+  length_min: 6
+  length_max: 14
+  special_chars_preset: basic
+  special_chars: ["!", "@", "#", "$"]
+  years_preset: recent
+  years: [2021, 2022, 2023, 2024, 2025, 2026, 2027]
+  leet: true
+  add_numeric_suffixes: true
+  add_decorations: true
+  add_keyboard_walks: true
+  add_top_bases: true
+  reverse_words: true
