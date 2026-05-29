@@ -20,16 +20,23 @@ CUPP original reste dans le dossier `CUPP/` à titre de référence.
 
 ## Installation
 
+Aucune installation manuelle des dépendances n'est nécessaire : au premier
+lancement, WORDOST vérifie et installe automatiquement ses prérequis
+(`click`, `rich`, `pyyaml`, `questionary`).
+
 ```powershell
-# Depuis le dossier WORDOST/
-pip install -e .
+git clone https://github.com/HugoPro/WORDOST.git
+cd WORDOST
+python wordost
 ```
 
-Ou sans installer :
+> `python wordost` (depuis le dossier) et `python -m wordost` sont équivalents.
+
+Optionnel — installer WORDOST comme commande `wordost` (entry point) :
 
 ```powershell
-pip install -r requirements.txt
-python -m wordost --help
+pip install -e .
+wordost
 ```
 
 ## Usage
@@ -37,7 +44,7 @@ python -m wordost --help
 ### Mode interactif (recommandé pour les TP)
 
 ```powershell
-python -m wordost interactive
+python wordost
 ```
 
 À chaque question :
